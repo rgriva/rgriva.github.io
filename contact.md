@@ -5,6 +5,6 @@ cwd: contact
 prompt: "finger raul"
 epigraph:
   text: "(...) o que foi feito das palavras que trocamos?"
-  author: "Ana Maria Martins"
-  source: "O Relâmpago"
+  author: "Ana Martins Marques"
+  source: "Relâmpagos"
 ---
