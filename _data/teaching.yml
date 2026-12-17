@@ -22,10 +22,11 @@
 - id: undergrad
   title: "Undergraduate Classes"
   items:
-    - title: "Machine Learning for Economics and Finance"
-      course: ml-econ-finance
-      year: 2026
-      note: "In construction!"
+    - title: "Machine Learning, AI, and Data Science for Economics (MADE) at FGV EPGE"
+      course: made
+      year: 2027
+      url: "https://epge-classes.github.io/MADE-2026/"
+      link: site
 
 - id: other
   title: "Other Stuff"
