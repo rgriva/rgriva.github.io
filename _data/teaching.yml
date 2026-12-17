@@ -1,18 +1,17 @@
 # Panels on /courses. Each group is one panel; `course` names are counted on the home page.
+# A course taught in several years is one item with `editions` (newest first): the
+# title links to the first edition and each year is its own link.
 
 - id: msc-phd
   title: "MSc/PhD Classes"
   items:
     - title: "Econometrics Core at FGV EPGE"
       course: econometrics
-      year: 2026
-      url: "https://epge-classes.github.io/econometrics-fgv-2026/"
-      link: site
-    - title: "Econometrics Core at FGV EPGE"
-      course: econometrics
-      year: 2025
-      url: "https://github.com/epge-classes/econometrics-fgv-2025"
-      link: github
+      editions:
+        - year: 2026
+          url: "https://epge-classes.github.io/econometrics-fgv-2026/"
+        - year: 2025
+          url: "https://github.com/epge-classes/econometrics-fgv-2025"
     - title: "Finance 1 at FGV EPGE"
       course: finance-1
       year: 2026

@@ -238,6 +238,7 @@ h2 .count::after { content: ")"; }
 
 /* Teaching: the year is what tells entries apart, so give it weight */
 .pg-teaching .meta { font-size: 1rem; font-weight: 700; letter-spacing: 0; }
+.pg-teaching .meta a { color: inherit; font: inherit; text-decoration-color: currentColor; text-decoration-thickness: 1px; }
 
 /* ---------- Resources ---------- */
 .jump { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-top: 1.25rem; font: 0.85rem/1.4 var(--mono); }

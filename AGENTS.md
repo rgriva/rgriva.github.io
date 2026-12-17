@@ -26,7 +26,7 @@ Quick guide for future sessions of Codex and Claude Code on this repo.
   - `_data/settings.yml` (`menu`, `social`, `contacts`)
   - `_data/research.yml` (working papers and publications, in display order)
   - `_data/news.yml` (home "News"; sorted newest first by `date`, the date of the commit that recorded each change)
-  - `_data/teaching.yml` (course groups; `course` ids are distinct courses)
+  - `_data/teaching.yml` (course groups; `course` ids are distinct courses; a course taught in several years is one item with `editions`, each year rendered as a link)
   - `_data/resources.yml` (resource sections; `blurb`/`note` accept Markdown)
 
 ## UI/theme contracts (important)

@@ -7,8 +7,14 @@ layout: default
   <h2 id="{{ g.id }}">{{ g.title }} <span class="count">{{ g.items | size }}</span></h2>
   <ul class="toc">
     {%- for i in g.items %}
+    {%- if i.editions %}
+    {%- capture meta %}{% for e in i.editions %}<a href="{{ e.url }}">{{ e.year }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}{% endcapture %}
+    {%- assign latest = i.editions | first %}
+    {% include toc-item.html item=i url=latest.url meta=meta detail=i.note links=false %}
+    {%- else %}
     {%- if i.year %}{% assign meta = i.year | append: '' %}{% else %}{% assign meta = '' %}{% endif %}
     {% include toc-item.html item=i meta=meta detail=i.note links=true %}
+    {%- endif %}
     {%- endfor %}
   </ul>
 </section>

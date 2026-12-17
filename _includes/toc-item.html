@@ -1,11 +1,12 @@
 {%- comment -%}
   One table-of-contents entry: title, dotted leader, meta; then detail lines.
-  Params: item, meta, detail (HTML), award (bool, reads item.award), links (bool)
+  Params: item, url (overrides item.url), meta, detail (HTML), award (bool, reads item.award), links (bool)
 {%- endcomment -%}
 {%- assign it = include.item -%}
+{%- assign url = include.url | default: it.url -%}
 {%- assign href = nil -%}
-{%- if it.url -%}
-  {%- if it.url contains '://' -%}{%- assign href = it.url -%}{%- else -%}{%- assign href = it.url | relative_url -%}{%- endif -%}
+{%- if url -%}
+  {%- if url contains '://' -%}{%- assign href = url -%}{%- else -%}{%- assign href = url | relative_url -%}{%- endif -%}
 {%- endif -%}
 <li>
   <div class="toc-line">
